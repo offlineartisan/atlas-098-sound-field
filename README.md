@@ -1,10 +1,16 @@
 # atlas-098-sound-field
 
-React + Three.js + GLSL audio-reactive 3D visualizer
+**Field trace** · Move a source around the stereo field.
+
+![Atlas 098 Field trace CLAP editor with Spread, Range, Doppler and Air controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [mbarzach/Sound-Field](https://github.com/mbarzach/Sound-Field) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — React + Three.js + GLSL audio-reactive 3D visualizer
 
 ## Download (Linux & macOS CLAP)
 
