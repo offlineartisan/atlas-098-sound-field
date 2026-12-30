@@ -1,6 +1,6 @@
 [package]
 name = "atlas-098-sound-field"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "React + Three.js + GLSL audio-reactive 3D visualizer"
